@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    
+</head>
+<body>
+    <!----------header---------->
+    <header class="header">
+        <a href="#"><img src="log.jpg" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+       <i class='bx bx-window-close' onclick="closeMenu()"></i>    
+                    <ul>
+                <li><a href="index.html">Home</a></li>
+                 <li><a href="about.html">About</a></li>
+                  <li><a href="services.html">Services</a></li>
+                   <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+       <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+    
+    <!------sub-header section------>
+    <section class ="sub-header" id="sub-header">
+   <h1>Contact<span>Me</span></h1>
+
+    </section><br><br>
+   
+  <!-------contact session-------->
+  <section class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.665111111111!2d4.253333314786741!3d8.133333194723622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104b0d8d6d6d6d6d%3A0x3056f82944f44f44!2sAdenike%20Area%2C%20Ogbomoso%2C%20Oyo%20State!5e0!3m2!1sen!2sng!4v1654703423423!5m2!1sen!2sng" width="600" height="450" frameborder="0" style="border:0" allowfullscreen></iframe>
+  </section>
+  
+  
+
+      <section class="contact" id="contact">
+          <div class="contact-text">
+             <h4 class="dot">Whatever your project may be...</h4> 
+              <p>As a design technologist, I'm  skilled in the latest design and development techniques,and I have a passion for creating unique and effective user experiences, let's talk about your specific needs and see how i can help.</p>
+             <div class="list">
+                 <li><a href="#">+2348117200346</a></li>
+                  <li><a href="#">abdulkabeermalik36@gmail.com</a></li>
+                   <li><a href="#">Like,Share & Subscribe</a></li>
+             </div>
+             <div class="icons">
+            <a href="#"><i class="bx bxl-facebook"></i></a>
+             <a href="#"><i class="bx bxl-medium"></i></a>
+              <a href="#"><i class="bx bxl-instagram-alt"></i></a>
+             <a href="#"><i class="bx bxl-twitter"></i></a>
+             </div>
+          </div>
+     <div class="contact-form">
+         <form action="">
+             <input type="name" placeholder="Your Name" required>
+             <input type="Email" placeholder="Your Email" required>
+             <input type="Number" placeholder="Your Mobile Number" required>
+         <textarea name="" id="" cols ="35" rows="10" placeholder="How Can I Help You?" required ></textarea>
+         <input type="submit" value="Send message" class="submit">
+         </form>
+     </div>
+      </section>
+      
+   
+      
+         <!------- footer -------->
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design with <i class='bx bx-heart'></i>By HIGHSHOW TECH</p>
+        </div>
+           <div class="move-up">
+            <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>
+           </div>
+    </footer>
+   
+   <!-- js for toggle menu --> 
+   <script>
+  var navMenu = document.getElementById("navMenu");                        
+  
+  function openMenu(){
+      navMenu.style.right ="0";
+   }
+   
+   function closeMenu(){
+      navMenu.style.right ="-200px";
+   }
+   </script>
+</body>  
+</html>

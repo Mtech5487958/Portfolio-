@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    
+</head>
+<body>
+    <!----------header---------->
+    <header class="header">
+        <a href="#"><img src="log.jpg" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+       <i class='bx bx-window-close' onclick="closeMenu()"></i>    
+                    <ul>
+                <li><a href="index.html">Home</a></li>
+                 <li><a href="about.html">About</a></li>
+                  <li><a href="services.html">Services</a></li>
+                   <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+       <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+    
+    <!------sub-header section------>
+    <section class ="sub-header" id="sub-header">
+        <h1><span>My</span>services</h1>
+    </section><br><br>
+    
+      <!-------about services-------->
+  <section class="services" id="services">
+      <div class="text-tittle">
+          <h2><span>what I</span> Do</h2>
+      </div>
+      <div class="services-content">
+          <div class="box">
+              <div class="icons">
+                  <i class="bx bx-code"></i>
+               </div>
+                   <h3>Frontend Development & Content Writing</h3>
+   <p>I'm proficient in HTML&CSS,CV WRITING,RESUME and I'm always up-to-date on the latest web development technologies.</p>
+                   <a href="#" class="btn">Start a project</a>
+          </div>
+           <div class="box">
+              <div class="icons">
+                  <i class="bx bx-devices"></i>
+                   </div>
+                   <h3>UI/UX Design </h3> 
+  <p>Need a new website design or a redesign of an existing product,i can help you create a user interface that will exceed your expectations.</p>
+                   <a href="#" class="btn">Read More</a>
+          </div>
+               <div class="box">
+              <div class="icons">
+                  <i class="bx bx-pen"></i>
+                   </div>
+                   <h3>Content Writing</h3>
+                   <p>I have experience in writing content,Cv writing, Resume writing as any structure of your choices.</p>
+                   <a href="#" class="btn">Read More</a>
+          </div>
+      </div>
+    </section>
+    
+
+  
+  <section class ="others" id="others">
+      <div class="sub-text-title"><br><br>
+          
+          <h2><span>Other</span> services</h2>
+      </div>
+      <div class="others-img">
+          <img src="MKtech.jpg" alt="">
+       <span class="circle-spin"></span>
+      </div>
+      <div class="others-text">
+          <h3>Graphic<span>Designing</span></h3>
+   <p>
+   -I bring a unique perspective to my work combining technical expertise with creative vision.<br><br>
+   
+   -I understand that the each project is unique,and I tailor my approach to meet individual needs.<br><br>
+   
+   -I help people achieve their full potential and make their dreams a reality.
+   </p>       
+      </div>
+      <div>
+    <a href="" class="btn">Enroll Now</a>
+      </div>
+  </section>
+ 
+   
+         <!------- footer -------->
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design with <i class='bx bx-heart'></i>By HIGHSHOW TECH</p>
+        </div>
+           <div class="move-up">
+            <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>
+           </div>
+    </footer>
+   
+   <!-- js for toggle menu --> 
+   <script>
+  var navMenu = document.getElementById("navMenu");                        
+  
+  function openMenu(){
+      navMenu.style.right ="0";
+   }
+   
+   function closeMenu(){
+      navMenu.style.right ="-200px";
+   }
+   </script>
+</body>  
+</html>

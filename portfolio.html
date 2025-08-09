@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    
+</head>
+<body>
+    <!----------header---------->
+    <header class="header">
+        <a href="#"><img src="log.jpg" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+       <i class='bx bx-window-close' onclick="closeMenu()"></i>    
+                    <ul>
+                <li><a href="index.html">Home</a></li>
+                 <li><a href="about.html">About</a></li>
+                  <li><a href="services.html">Services</a></li>
+                   <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+       <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+    
+    <!------sub-header section------>
+ <section class ="sub-header"id="sub-header">
+   <h1><span>Recent</span>projects</h1>
+ </section><br><br>
+   
+   <!-------portfolio section-------->
+     <section class="portfolio" id="portfolio">
+         <div class="sub-text-title">
+             <h2>Frontend Development<span>projects</span></h2>
+         </div>
+         <div class="portfolio-content">
+             <div class="row">
+                 <img src="my work.jpg" alt="">
+                 <div class="cover">
+                    <h5>Visual Designs</h5> 
+                    <p>Welcome to the future of student life,I’ve built a smart user-friendly portal designed to make academic tasks simpler, faster, and more organized. From accessing results to managing course materials, everything’s just a few clicks away. This isn’t just a system it’s a digital companion for every student’s journey.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+             </div>
+              <div class="row">
+                 <img src="my work2.jpg" alt="">
+                 <div class="cover">
+                    <h5>Visual Designs</h5> 
+                    <p>I’ve developed a modern, easy to use website for plumbing and tiling services built to connect customers with reliable professionals in just a few clicks. It showcases services clearly, makes booking simple, and helps businesses stand out with a trusted online presence. Clean design, smooth experience just like the work it represents</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+                </div>   
+              <div class="row">
+                 <img src="my work3.jpg" alt="">
+                 <div class="cover">
+                    <h5>Visual Designs</h5> 
+                    <p>I created a clean, beginner friendly platform for learning code designed to make tech skills accessible, fun, and practical. Whether you're just starting or leveling up, the site offers structured lessons, hands on practice, and real support to help you grow with confidence. Learn at your pace, build with purpose.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+             </div>
+              <div class="row">
+                 <img src="my work4.jpg" alt="">
+                 <div class="cover">
+                    <h5>Visual Designs</h5> 
+                    <p>I developed a smart, secure website tailored for chemists making drug sales, inventory, and daily operations easier and more efficient. From managing prescriptions to tracking stock, it’s built to support both staff and customers with a clean, user-friendly experience. Simple, reliable, and made for real world pharmacy needs</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+             </div>
+              <div class="row">
+                 <img src="my work5.jpg" alt="">
+                 <div class="cover">
+                    <h5>Visual Designs</h5> 
+                    <p>I built a beginner friendly coding website designed to make learning programming simple, fun, and approachable. No jargon, no pressure just step by step lessons, hands-on practice, and support to help anyone start their coding journey with confidence. Learn to code, even if you've never tried before.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+             </div>
+           
+         </div>
+     </section>
+   
+      <section class="portfolio" id="portfolio">
+         <div class="sub-text-title">
+             <h2>Content Writing<span>project</span></h2>
+         </div>
+         <div class="portfolio-content">
+        <div class="row">
+                 <img src="my work6.jpg" alt="">
+                 <div class="cover">
+                    <h5>Visual Designs</h5> 
+                    <p>I craft clear, engaging content that connects with people and delivers real value. Whether it's for websites, blogs, or brands, my writing is tailored to inform, inspire, and drive results. Words that speak to your audience — with purpose and personality.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+             </div>
+         </div>
+     </section>
+     
+   
+      
+      
+         <!------- footer -------->
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design with <i class='bx bx-heart'></i>By HIGHSHOW TECH</p>
+        </div>
+           <div class="move-up">
+            <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>
+           </div>
+    </footer>
+   
+   <!-- js for toggle menu --> 
+   <script>
+  var navMenu = document.getElementById("navMenu");                        
+  
+  function openMenu(){
+      navMenu.style.right ="0";
+   }
+   
+   function closeMenu(){
+      navMenu.style.right ="-200px";
+   }
+   </script>
+</body>  
+</html>

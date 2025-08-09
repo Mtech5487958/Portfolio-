@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    
+</head>
+<body>
+    <!----------header---------->
+    <header class="header">
+        <a href="#"><img src="log.jpg" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+       <i class='bx bx-window-close' onclick="closeMenu()"></i>    
+                    <ul>
+                <li><a href="index.html">Home</a></li>
+                 <li><a href="about.html">About</a></li>
+                  <li><a href="services.html">Services</a></li>
+                   <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+       <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+    
+    <!------sub-header section------>
+    <section class ="sub-header" id="sub-header">
+         <h1>About<span>Me</span></h>
+    </section><br><br>
+   
+  <!--------about section-------->
+  <section class="about" id="about">
+      <div class="about-img">
+          <img src="HIGhShOW.jpg" alt="about-img" width="240" height="45%">
+      </div>
+      
+      <div class="about-text">
+         <h4><span>I'm a</span> Design Technologist</h4>
+          <p>
+  Who loves creating  effective and beautiful over experiences.with a passion for technology and a back for problem-solving, I'm always looking for new and creative ways to bring ideas to life.<br><br>With my expertise in technology, design and creativity,I empower people to take control of their own destiny and build the life they want, whether it's learning to code, designing a website, or simply expanding their horizons, I'm here to support them every step of the way.<br><br>When I'm not working on the latent design project,you can find me doing things I love, like coding, graphic design, content writing,CV writing or Resume, I'm a big believer in the power of balance,and I make care to take time for the things that bring me joy, This approach helps me bring fresh ideas and a positive attitude to every project I take on.
+         </p>
+          <a href="https://mtechhb.netlify.app/"class="btn">let's talk</a>
+      </div><br><br>
+  </section>
+  
+  <section class ="others" id="others">
+      <div class="sub-text-title"><br><br>
+          <h2>Why<span>Me?</span></h2>
+      </div>
+      <div class="others-img">
+          <img src="cod.jpg" alt="">
+       <span class="circle-spin"></span>
+      </div>
+      <div class="others-text">
+          <h3><span>As</span>  a Design technologist, content writer & frontend developer.</h3>
+   <p>
+   -I bring a unique perspective to my work combining technical expertise with creative vision.<br><br>
+   
+   -I understand that the each project is unique,and I tailor my approach to meet individual needs.<br><br>
+   
+   -I help people achieve their full potential and make their dreams a reality.
+   </p>       
+      </div>
+      <div>
+    <a href="" class="btn">Hire Me</a>
+      </div>
+  </section>
+ 
+   
+      
+         <!------- footer -------->
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design with <i class='bx bx-heart'></i>By HIGHSHOW TECH</p>
+        </div>
+           <div class="move-up">
+            <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>
+           </div>
+    </footer>
+   
+   <!-- js for toggle menu --> 
+   <script>
+  var navMenu = document.getElementById("navMenu");                        
+  
+  function openMenu(){
+      navMenu.style.right ="0";
+   }
+   
+   function closeMenu(){
+      navMenu.style.right ="-200px";
+   }
+   </script>
+</body>  
+</html>
